@@ -19,4 +19,4 @@ const client = new CheckThatPhone(process.env.CHECKTHATPHONE_API_KEY);
 const { data } = await client.lookup('8182925409', { litigatorFilter: true, dncOther: true });
 ```
 
-Also available on the [Apify](https://apify.com/checkthatphone/phone-validator) and RapidAPI marketplaces.
+Also available on the [Apify](https://apify.com/checkthatphone/phone-validator) and [RapidAPI](https://rapidapi.com/checkthatphone/api/checkthatphone) marketplaces.
