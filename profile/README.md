@@ -1,6 +1,6 @@
 # CheckThatPhone
 
-Phone validation API for US and Canadian numbers. Each lookup runs a live carrier dip and returns the carrier, line type, ported flag and routing number, a recent deactivation date, whether the line can take a text, and where the number was issued. Optional TCPA litigator and free state do-not-call checks run in the same call. Free plan: 500 lookups a month.
+Phone validation API for US and Canadian numbers. Each lookup runs a live carrier dip and returns the carrier, line type, VoIP detection by carrier, ported flag and routing number, a recent deactivation date, whether the line can take a text, and where the number was issued. Optional TCPA litigator and free state do-not-call checks run in the same call. Free plan: 500 lookups a month.
 
 **[checkthatphone.com](https://checkthatphone.com)** · **[API docs](https://checkthatphone.com/docs)** · **[Pricing](https://checkthatphone.com/pricing)**
 
